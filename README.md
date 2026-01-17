@@ -1,2 +1,5 @@
 # gettingstarted
-Hi Guys &lt;br> First Repository &lt;br> Author - Aryan Kumar
+Hi Guys &lt;
+First Repository
+&lt;
+Author - Aryan Kumar
